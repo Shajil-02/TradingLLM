@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.7
+pydantic-settings
+sqlalchemy>=2.0
+psycopg[binary]
+python-multipart
+pandas
+yfinance
+passlib[bcrypt]
+python-jose[cryptography]
+cryptography
+streamlit
+plotly
+langgraph
+litellm
+groq

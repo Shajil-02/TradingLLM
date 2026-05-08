@@ -1,0 +1,1548 @@
+{
+  "portfolios": {
+    "f3a8fd88-eebf-4203-83af-07b1f3cf30dd": {
+      "portfolio_name": "Demo Portfolio",
+      "cash_balance": 50000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "f3a8fd88-eebf-4203-83af-07b1f3cf30dd",
+      "created_at": "2026-05-07T19:34:14.347528+00:00"
+    },
+    "c7a7608e-a281-48a3-bd85-800922da5e16": {
+      "portfolio_name": "Demo Portfolio",
+      "cash_balance": 48830.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 6,
+          "average_buy_price": 1445.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16",
+      "created_at": "2026-05-07T19:54:33.113032+00:00"
+    },
+    "7520fd3f-402d-4dcb-90ea-b83ce9a93a9e": {
+      "portfolio_name": "Live Portfolio",
+      "cash_balance": 10000.0,
+      "portfolio_mode": "live",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "7520fd3f-402d-4dcb-90ea-b83ce9a93a9e",
+      "created_at": "2026-05-07T20:13:19.113931+00:00"
+    },
+    "e15e3630-1deb-407c-880f-260755fb4ed7": {
+      "portfolio_name": "Demo Portfolio 3",
+      "cash_balance": 50000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "e15e3630-1deb-407c-880f-260755fb4ed7",
+      "created_at": "2026-05-07T20:36:01.811608+00:00"
+    },
+    "385f6bcb-4a55-4b02-a641-e0e8f63ddf96": {
+      "portfolio_name": "Demo Portfolio",
+      "cash_balance": 50000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96",
+      "created_at": "2026-05-07T20:42:32.999310+00:00"
+    },
+    "5a8efb01-7146-45e0-af76-a8812e59281b": {
+      "portfolio_name": "Demo Portfolio",
+      "cash_balance": 50000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b",
+      "created_at": "2026-05-08T00:46:10.341155+00:00"
+    },
+    "ce6c6dbd-c06b-4886-b8a9-b6dcd1697088": {
+      "portfolio_name": "sample-run",
+      "cash_balance": 100000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "ce6c6dbd-c06b-4886-b8a9-b6dcd1697088",
+      "created_at": "2026-05-08T01:11:47.832264+00:00"
+    },
+    "5e6777c2-da07-4f08-a6f1-c15a071b3fc7": {
+      "portfolio_name": "bench",
+      "cash_balance": 100000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "5e6777c2-da07-4f08-a6f1-c15a071b3fc7",
+      "created_at": "2026-05-08T01:28:26.258994+00:00"
+    },
+    "49062edf-ed06-4166-8e4f-9d72d5c69353": {
+      "portfolio_name": "bench",
+      "cash_balance": 100000.0,
+      "portfolio_mode": "paper",
+      "base_currency": "INR",
+      "holdings": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "quantity": 10,
+          "average_buy_price": 3800.0,
+          "isin": "INE467B01029",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "quantity": 5,
+          "average_buy_price": 1500.0,
+          "isin": "INE009A01021",
+          "asset_class": "equity",
+          "target_weight": null
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "quantity": 3,
+          "average_buy_price": 2800.0,
+          "isin": "INE002A01018",
+          "asset_class": "equity",
+          "target_weight": null
+        }
+      ],
+      "portfolio_id": "49062edf-ed06-4166-8e4f-9d72d5c69353",
+      "created_at": "2026-05-08T01:31:14.767943+00:00"
+    }
+  },
+  "runs": {
+    "97458442-8a58-4cd6-abdd-2e3f6788d239": {
+      "run_id": "97458442-8a58-4cd6-abdd-2e3f6788d239",
+      "portfolio_id": "f3a8fd88-eebf-4203-83af-07b1f3cf30dd",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 12967,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 7124,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 12972,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T19:35:46.724543+00:00"
+    },
+    "ff0163dc-6f4a-439a-b84f-5d8773f5754a": {
+      "run_id": "ff0163dc-6f4a-439a-b84f-5d8773f5754a",
+      "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 8758,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 7080,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 7797,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T19:55:45.937070+00:00"
+    },
+    "77b88af2-7b17-40ff-b485-2df30bb17ad9": {
+      "run_id": "77b88af2-7b17-40ff-b485-2df30bb17ad9",
+      "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 6989,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 6319,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 9758,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:03:36.029464+00:00"
+    },
+    "04a4ff7f-eeca-4407-92ad-6d1b9e3442db": {
+      "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+      "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 7233,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 6878,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 9116,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:09:32.991358+00:00"
+    },
+    "9877e914-e585-4b0f-8fae-b7284b134c0d": {
+      "run_id": "9877e914-e585-4b0f-8fae-b7284b134c0d",
+      "portfolio_id": "7520fd3f-402d-4dcb-90ea-b83ce9a93a9e",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 8561,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 6880,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "HOLD",
+          "confidence": 50.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fallback used or insufficient evidence."
+          ],
+          "risk_note": "Confidence too low (50.0); stay cautious.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 13595,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:14:18.436137+00:00"
+    },
+    "7720cf16-8dc8-4e2f-beb9-8ad47816df09": {
+      "run_id": "7720cf16-8dc8-4e2f-beb9-8ad47816df09",
+      "portfolio_id": "e15e3630-1deb-407c-880f-260755fb4ed7",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2400.0,
+          "stop_loss": 2250.0,
+          "target": 2550.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (31.86%) indicating potential bounce",
+            "Current price (2435.40) is below 20-day moving average (2505.72)"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 8565,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1167.0,
+          "entry_high": 1200.0,
+          "stop_loss": 1150.0,
+          "target": 1250.0,
+          "reason": [
+            "The current price of INFY is lower than its 20-day moving average, indicating a potential buying opportunity.",
+            "The RSI of INFY is low, which can indicate a potential rebound in the stock price."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 7193,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1377.5850158691405,
+          "entry_high": 1437.9000244140625,
+          "stop_loss": 1370.0,
+          "target": 1500.0,
+          "reason": [
+            "Bullish trend in the market",
+            "Moderate RSI value (69.87%)",
+            "Stock price below 20-day moving average",
+            "Holding is below average buy price",
+            "The stock is in a bullish trend.",
+            "The RSI value is moderate, indicating a potential buying opportunity.",
+            "The MA20 is below the latest price, indicating a potential upward trend.",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 31879,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:37:10.021551+00:00"
+    },
+    "802ffe42-746a-4b8d-9e5b-013f19264ffd": {
+      "run_id": "802ffe42-746a-4b8d-9e5b-013f19264ffd",
+      "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2400.0,
+          "stop_loss": 2350.0,
+          "target": 2600.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (31.86%) indicating potential reversal",
+            "Current price (Rs. 2435.40) is lower than the 20-day moving average (Rs. 2505.72)",
+            "Bearish trend",
+            "Low RSI (31.86%)",
+            "Decreasing stock price",
+            "MA20 is above latest price"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 8252,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1167.0,
+          "entry_high": 1200.0,
+          "stop_loss": 1150.0,
+          "target": 1220.0,
+          "reason": [
+            "Bearish market trend",
+            "Low RSI (21.15%) indicating oversold condition",
+            "Current price (1167.20) is below 20-day moving average (1242.35)",
+            "Holding price (1500.00) is higher than current market price"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 7359,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 3700.0,
+          "entry_high": 3750.0,
+          "stop_loss": 3650.0,
+          "target": 3920.0,
+          "reason": [
+            "The RSI value of 69.87 indicates that the stock is overbought.",
+            "The market trend is bullish, but the holding is not aligned with the trend.",
+            "The average buy price of 2800.0 is higher than the current market price of 1437.9.",
+            "The stock is in a bullish trend with a moderate RSI value.",
+            "The RSI value is moderate (69.87%) which indicates a potential buying opportunity.",
+            "The MA20 is lower than the latest price which indicates a potential upward trend.",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 32801,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:43:35.114612+00:00"
+    },
+    "1dc09ac9-c55e-42ef-8c19-1baaae50c9a3": {
+      "run_id": "1dc09ac9-c55e-42ef-8c19-1baaae50c9a3",
+      "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2400.0,
+          "stop_loss": 2250.0,
+          "target": 2550.0,
+          "reason": [
+            "Bearish trend in the market",
+            "RSI is oversold, indicating potential bounce",
+            "Price has fallen significantly from the moving average (MA20)",
+            "No target weight is set, indicating no specific investment strategy",
+            "Bearish trend",
+            "Low RSI (31.86%)",
+            "Price below 20-day MA (2435.40 vs 2505.72)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 31.86362925180711,
+          "market_trend": "bearish",
+          "latency_ms": 8006,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1050.0,
+          "entry_high": 1100.0,
+          "stop_loss": 1000.0,
+          "target": 1150.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Low RSI (21.15) indicating oversold conditions",
+            "Current price (1167.20) is below the 20-day moving average (1242.35)"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 21.146561224669497,
+          "market_trend": "bearish",
+          "latency_ms": 6931,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 3700.0,
+          "entry_high": 3750.0,
+          "stop_loss": 3650.0,
+          "target": 3920.0,
+          "reason": [
+            "The RSI value of 69.87 indicates that the stock is overbought.",
+            "The market trend is bullish, but the stock's price is above the 20-day moving average.",
+            "The holding's average buy price is 2800.0, which is higher than the current market price of 1437.9.",
+            "The stock is in a bullish trend with a moderate RSI value.",
+            "The MA20 value is below the latest price, indicating a potential upward trend.",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 69.87397503094077,
+          "market_trend": "bullish",
+          "latency_ms": 31680,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-07T20:55:10.326479+00:00"
+    },
+    "2f12af02-f973-4d5a-913a-f8df7f197176": {
+      "run_id": "2f12af02-f973-4d5a-913a-f8df7f197176",
+      "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2350.0,
+          "stop_loss": 2250.0,
+          "target": 2450.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (28.53%) indicating potential bounce",
+            "Price (2401.4) is below 20-day MA (2497.83)"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 28.53395737112635,
+          "market_trend": "bearish",
+          "latency_ms": 10619,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1162.7,
+          "entry_high": 1233.18,
+          "stop_loss": 1162.7,
+          "target": 1233.18,
+          "reason": [
+            "The current market trend is bearish.",
+            "The RSI is at 20.83, indicating oversold conditions.",
+            "The stock price is below its 20-day moving average.",
+            "The holding is overvalued based on the current market context.",
+            "Bearish trend",
+            "Low RSI (20.83%)",
+            "Price below 20-day MA (1162.7 < 1233.18)"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 20.83023288300339,
+          "market_trend": "bearish",
+          "latency_ms": 6241,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "SELL",
+          "confidence": 70.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Market trend is bearish",
+            "RSI is high, indicating overbought condition",
+            "Price is below 20-day moving average"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 66.33028231871138,
+          "market_trend": "bullish",
+          "latency_ms": 28957,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-08T00:47:10.953200+00:00"
+    },
+    "909e3075-5f8f-437a-bd1e-15893c178e0c": {
+      "run_id": "909e3075-5f8f-437a-bd1e-15893c178e0c",
+      "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2400.0,
+          "stop_loss": 2350.0,
+          "target": 2500.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (28.53%) indicating potential reversal",
+            "Price is below 20-day moving average (MA20)",
+            "Holding is not aligned with target weight",
+            "Bearish trend",
+            "Low RSI (28.53%)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 28.53395737112635,
+          "market_trend": "bearish",
+          "latency_ms": 8741,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1162.7,
+          "entry_high": 1233.18,
+          "stop_loss": 1100.0,
+          "target": 1300.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (20.83%) indicating potential reversal",
+            "Price has fallen below 20-day MA (1162.7 vs 1233.18)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 20.83023288300339,
+          "market_trend": "bearish",
+          "latency_ms": 7041,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1436.0,
+          "entry_high": 1450.0,
+          "stop_loss": 1400.0,
+          "target": 1500.0,
+          "reason": [
+            "The stock is trading below its average buy price, indicating a potential undervaluation.",
+            "The RSI is at 66.33, which is above the neutral zone, suggesting the stock is overbought.",
+            "The market trend is bullish, which may indicate a potential short-term increase in price.",
+            "The stock is in a bullish trend with a moderate RSI value.",
+            "The RSI value is moderate (66.33%), indicating a potential buying opportunity.",
+            "The MA20 is lower than the latest price, indicating a potential upward trend.",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 66.33028231871138,
+          "market_trend": "bullish",
+          "latency_ms": 32025,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-08T00:57:58.672934+00:00"
+    },
+    "2eb720ca-3da7-4574-871e-71981406f054": {
+      "run_id": "2eb720ca-3da7-4574-871e-71981406f054",
+      "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 2300.0,
+          "entry_high": 2400.0,
+          "stop_loss": 2350.0,
+          "target": 2500.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI indicating potential bounce",
+            "Trend is bearish",
+            "RSI is low (28.53%)",
+            "Price is below 20-day moving average"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 28.53395737112635,
+          "market_trend": "bearish",
+          "latency_ms": 8204,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1100.0,
+          "entry_high": 1150.0,
+          "stop_loss": 1080.0,
+          "target": 1200.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (20.83%) indicating potential reversal",
+            "Price has fallen below MA20 (1233.18)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 20.83023288300339,
+          "market_trend": "bearish",
+          "latency_ms": 7350,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 3700.0,
+          "entry_high": 3750.0,
+          "stop_loss": 3650.0,
+          "target": 3920.0,
+          "reason": [
+            "Bullish case not available; defaulting to evidence-based optimism.",
+            "The stock is trading above its 20-day moving average, indicating a bullish trend.",
+            "The RSI value is moderate, indicating a potential buying opportunity.",
+            "The MA20 is below the latest price, indicating a potential upward trend."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 66.33028231871138,
+          "market_trend": "bullish",
+          "latency_ms": 30717,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-08T01:03:29.048847+00:00"
+    },
+    "7efdb6db-b5d4-4987-8501-37456c697807": {
+      "run_id": "7efdb6db-b5d4-4987-8501-37456c697807",
+      "portfolio_id": "ce6c6dbd-c06b-4886-b8a9-b6dcd1697088",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 3700.0,
+          "entry_high": 3750.0,
+          "stop_loss": 3650.0,
+          "target": 3920.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (28.53%) indicating potential reversal",
+            "Price (2401.40) is below 20-day MA (2497.83)",
+            "Holding price (3800.00) is higher than current market price",
+            "Bearish trend",
+            "Low RSI (28.53395737112635)",
+            "Price below 20-day MA (2401.39990234375 < 2497.8349853515624)"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 28.53395737112635,
+          "market_trend": "bearish",
+          "latency_ms": 8952,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1162.0,
+          "entry_high": 1233.0,
+          "stop_loss": 1150.0,
+          "target": 1300.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (20.83%) indicating potential reversal",
+            "Price is below 20-day moving average (1233.18)",
+            "No target weight set for the holding",
+            "Bearish trend",
+            "Low RSI (20.83%)",
+            "Price below 20-day MA (1162.70 vs 1233.18)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 20.83023288300339,
+          "market_trend": "bearish",
+          "latency_ms": 7323,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "SELL",
+          "confidence": 70.0,
+          "entry_low": null,
+          "entry_high": null,
+          "stop_loss": null,
+          "target": null,
+          "reason": [
+            "Fundamental Analysis: Sell RELIANCE holding due to bearish market trend and high RSI",
+            "Technical Analysis: Bullish trend with moderate RSI and increasing volume contradicted by Fundamental Analysis"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 66.33028231871138,
+          "market_trend": "bullish",
+          "latency_ms": 26611,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-08T01:12:32.792025+00:00"
+    },
+    "57fca8bd-99da-4e83-9369-30c16bdb8eec": {
+      "run_id": "57fca8bd-99da-4e83-9369-30c16bdb8eec",
+      "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16",
+      "recommendations": [
+        {
+          "symbol": "TCS",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 3700.0,
+          "entry_high": 3750.0,
+          "stop_loss": 3650.0,
+          "target": 3920.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Oversold RSI (28.53%) indicating potential reversal",
+            "Current price (2401.40) is below 20-day moving average (2497.83)",
+            "Holding price (3800.00) is higher than current market price",
+            "Bearish trend",
+            "Low RSI (28.53%)",
+            "Price below MA20"
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 28.53395737112635,
+          "market_trend": "bearish",
+          "latency_ms": 9108,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "INFY",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1150.0,
+          "entry_high": 1170.0,
+          "stop_loss": 1140.0,
+          "target": 1190.0,
+          "reason": [
+            "Bearish trend in the market",
+            "Low RSI (20.83%) indicating oversold conditions",
+            "Price is below 20-day moving average (1233.18)",
+            "No target weight set for this holding",
+            "Bearish trend",
+            "Low RSI (20.83%)",
+            "Price below 20-day MA (1162.7 vs 1233.18)",
+            "Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 20.83023288300339,
+          "market_trend": "bearish",
+          "latency_ms": 8223,
+          "model_used": "groq->ollama fallback"
+        },
+        {
+          "symbol": "RELIANCE",
+          "exchange": "NSE",
+          "action": "BUY",
+          "confidence": 75.0,
+          "entry_low": 1430.0,
+          "entry_high": 1450.0,
+          "stop_loss": 1400.0,
+          "target": 1500.0,
+          "reason": [
+            "Fundamental Analysis: Sell RELIANCE due to overbought conditions and bearish trend reversal",
+            "Technical Analysis: The stock is in a bullish trend with a moderate RSI of 66.33.",
+            "Bull Research: Bullish case not available; defaulting to evidence-based optimism."
+          ],
+          "risk_note": "Risk checks passed.",
+          "approval_status": "pending",
+          "market_rsi": 66.33028231871138,
+          "market_trend": "bullish",
+          "latency_ms": 30017,
+          "model_used": "groq->ollama fallback"
+        }
+      ],
+      "created_at": "2026-05-08T01:57:31.839411+00:00"
+    }
+  },
+  "paper_trades": {
+    "a2d4e115-3083-4896-961e-e1577ecbdd10": {
+      "trade_id": "a2d4e115-3083-4896-961e-e1577ecbdd10",
+      "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+      "symbol": "RELIANCE",
+      "action": "HOLD",
+      "quantity": 1,
+      "price": null,
+      "status": "executed",
+      "created_at": "2026-05-07T20:11:11.281141+00:00"
+    },
+    "fa2a1fe6-fe93-424b-b828-4854a3921d77": {
+      "trade_id": "fa2a1fe6-fe93-424b-b828-4854a3921d77",
+      "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+      "symbol": "RELIANCE",
+      "action": "HOLD",
+      "quantity": 1,
+      "price": null,
+      "status": "executed",
+      "created_at": "2026-05-07T20:11:31.243765+00:00"
+    },
+    "f8f335d8-47e9-4e7d-9b98-383150b2ee3f": {
+      "trade_id": "f8f335d8-47e9-4e7d-9b98-383150b2ee3f",
+      "run_id": "802ffe42-746a-4b8d-9e5b-013f19264ffd",
+      "symbol": "RELIANCE",
+      "action": "BUY",
+      "quantity": 2,
+      "price": 3750.0,
+      "status": "executed",
+      "created_at": "2026-05-07T20:46:01.521970+00:00"
+    },
+    "c3c1089e-15a0-4686-9a99-1910bcc75222": {
+      "trade_id": "c3c1089e-15a0-4686-9a99-1910bcc75222",
+      "run_id": "57fca8bd-99da-4e83-9369-30c16bdb8eec",
+      "symbol": "INFY",
+      "action": "BUY",
+      "quantity": 1,
+      "price": 1170.0,
+      "status": "executed",
+      "created_at": "2026-05-08T01:58:41.040854+00:00"
+    }
+  },
+  "audit": [
+    {
+      "time": "2026-05-07T19:34:14.358618+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "f3a8fd88-eebf-4203-83af-07b1f3cf30dd"
+      }
+    },
+    {
+      "time": "2026-05-07T19:35:46.749218+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "97458442-8a58-4cd6-abdd-2e3f6788d239",
+        "portfolio_id": "f3a8fd88-eebf-4203-83af-07b1f3cf30dd"
+      }
+    },
+    {
+      "time": "2026-05-07T19:54:33.124547+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    },
+    {
+      "time": "2026-05-07T19:55:45.950663+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "ff0163dc-6f4a-439a-b84f-5d8773f5754a",
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    },
+    {
+      "time": "2026-05-07T20:03:36.044519+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "77b88af2-7b17-40ff-b485-2df30bb17ad9",
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    },
+    {
+      "time": "2026-05-07T20:09:33.008351+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    },
+    {
+      "time": "2026-05-07T20:11:11.298187+00:00",
+      "event_type": "paper_trade_saved",
+      "data": {
+        "trade_id": "a2d4e115-3083-4896-961e-e1577ecbdd10",
+        "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+        "symbol": "RELIANCE",
+        "action": "HOLD",
+        "quantity": 1,
+        "price": null,
+        "status": "executed",
+        "created_at": "2026-05-07T20:11:11.281141+00:00"
+      }
+    },
+    {
+      "time": "2026-05-07T20:11:31.257376+00:00",
+      "event_type": "paper_trade_saved",
+      "data": {
+        "trade_id": "fa2a1fe6-fe93-424b-b828-4854a3921d77",
+        "run_id": "04a4ff7f-eeca-4407-92ad-6d1b9e3442db",
+        "symbol": "RELIANCE",
+        "action": "HOLD",
+        "quantity": 1,
+        "price": null,
+        "status": "executed",
+        "created_at": "2026-05-07T20:11:31.243765+00:00"
+      }
+    },
+    {
+      "time": "2026-05-07T20:13:19.126155+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "7520fd3f-402d-4dcb-90ea-b83ce9a93a9e"
+      }
+    },
+    {
+      "time": "2026-05-07T20:14:18.450356+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "9877e914-e585-4b0f-8fae-b7284b134c0d",
+        "portfolio_id": "7520fd3f-402d-4dcb-90ea-b83ce9a93a9e"
+      }
+    },
+    {
+      "time": "2026-05-07T20:36:01.825603+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "e15e3630-1deb-407c-880f-260755fb4ed7"
+      }
+    },
+    {
+      "time": "2026-05-07T20:37:10.038537+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "7720cf16-8dc8-4e2f-beb9-8ad47816df09",
+        "portfolio_id": "e15e3630-1deb-407c-880f-260755fb4ed7"
+      }
+    },
+    {
+      "time": "2026-05-07T20:42:33.010292+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96"
+      }
+    },
+    {
+      "time": "2026-05-07T20:43:35.130613+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "802ffe42-746a-4b8d-9e5b-013f19264ffd",
+        "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96"
+      }
+    },
+    {
+      "time": "2026-05-07T20:46:01.534106+00:00",
+      "event_type": "paper_trade_saved",
+      "data": {
+        "trade_id": "f8f335d8-47e9-4e7d-9b98-383150b2ee3f",
+        "run_id": "802ffe42-746a-4b8d-9e5b-013f19264ffd",
+        "symbol": "RELIANCE",
+        "action": "BUY",
+        "quantity": 2,
+        "price": 3750.0,
+        "status": "executed",
+        "created_at": "2026-05-07T20:46:01.521970+00:00"
+      }
+    },
+    {
+      "time": "2026-05-07T20:55:10.336480+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "1dc09ac9-c55e-42ef-8c19-1baaae50c9a3",
+        "portfolio_id": "385f6bcb-4a55-4b02-a641-e0e8f63ddf96"
+      }
+    },
+    {
+      "time": "2026-05-08T00:46:10.350205+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b"
+      }
+    },
+    {
+      "time": "2026-05-08T00:47:10.996273+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "2f12af02-f973-4d5a-913a-f8df7f197176",
+        "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b"
+      }
+    },
+    {
+      "time": "2026-05-08T00:57:58.684948+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "909e3075-5f8f-437a-bd1e-15893c178e0c",
+        "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b"
+      }
+    },
+    {
+      "time": "2026-05-08T01:03:29.060873+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "2eb720ca-3da7-4574-871e-71981406f054",
+        "portfolio_id": "5a8efb01-7146-45e0-af76-a8812e59281b"
+      }
+    },
+    {
+      "time": "2026-05-08T01:11:47.842291+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "ce6c6dbd-c06b-4886-b8a9-b6dcd1697088"
+      }
+    },
+    {
+      "time": "2026-05-08T01:12:32.806736+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "7efdb6db-b5d4-4987-8501-37456c697807",
+        "portfolio_id": "ce6c6dbd-c06b-4886-b8a9-b6dcd1697088"
+      }
+    },
+    {
+      "time": "2026-05-08T01:28:26.268993+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "5e6777c2-da07-4f08-a6f1-c15a071b3fc7"
+      }
+    },
+    {
+      "time": "2026-05-08T01:31:14.777845+00:00",
+      "event_type": "portfolio_saved",
+      "data": {
+        "portfolio_id": "49062edf-ed06-4166-8e4f-9d72d5c69353"
+      }
+    },
+    {
+      "time": "2026-05-08T01:57:31.855377+00:00",
+      "event_type": "pipeline_run_saved",
+      "data": {
+        "run_id": "57fca8bd-99da-4e83-9369-30c16bdb8eec",
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    },
+    {
+      "time": "2026-05-08T01:58:41.056894+00:00",
+      "event_type": "paper_trade_saved",
+      "data": {
+        "trade_id": "c3c1089e-15a0-4686-9a99-1910bcc75222",
+        "run_id": "57fca8bd-99da-4e83-9369-30c16bdb8eec",
+        "symbol": "INFY",
+        "action": "BUY",
+        "quantity": 1,
+        "price": 1170.0,
+        "status": "executed",
+        "created_at": "2026-05-08T01:58:41.040854+00:00"
+      }
+    },
+    {
+      "time": "2026-05-08T01:58:41.106006+00:00",
+      "event_type": "portfolio_updated",
+      "data": {
+        "portfolio_id": "c7a7608e-a281-48a3-bd85-800922da5e16"
+      }
+    }
+  ]
+}
